@@ -46,9 +46,13 @@ export function Header({ t, lang, setLang, onBook }: HeaderProps) {
             alt={site.name}
             className="w-10 h-10 rounded-full object-cover ring-1 ring-bone/15 group-hover:ring-mint transition"
           />
-          <div className="hidden sm:flex flex-col leading-none">
-            <span className="font-display text-lg tracking-tight">{site.name.toUpperCase()}</span>
-            <span className="font-mono text-[10px] hairline text-dust">EPK · BOOKING</span>
+          <div className="flex flex-col leading-none">
+            <span className="font-display text-base sm:text-lg tracking-tight whitespace-nowrap">
+              {site.name.toUpperCase()}
+            </span>
+            <span className="font-mono text-[9px] sm:text-[10px] hairline text-dust">
+              EPK · BOOKING
+            </span>
           </div>
         </a>
 
